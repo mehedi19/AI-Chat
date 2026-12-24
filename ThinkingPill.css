@@ -1,0 +1,22 @@
+.thinking-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 72px;
+  padding: 0 32px 0 14px;
+  border: 1px solid #262626;
+  border-radius: 999px;
+  background: #1b1b1b;
+  color: #8f8f8f;
+  font: 500 18px/24px Inter, system-ui, sans-serif;
+  animation: pill-enter 0.3s ease both;
+}
+.thinking-dots i { font-style: normal; animation: dot 1.4s ease-in-out infinite; }
+.thinking-dots i:nth-child(2) { animation-delay: 0.15s; }
+.thinking-dots i:nth-child(3) { animation-delay: 0.3s; }
+.thinking-dots i:nth-child(4) { animation-delay: 0.45s; }
+@keyframes dot { 0%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+@keyframes pill-enter { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) {
+  .thinking-pill, .thinking-dots i { animation: none; }
+}
